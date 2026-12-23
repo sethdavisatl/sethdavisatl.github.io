@@ -1,6 +1,6 @@
 (function () {
   var STORAGE_KEY = "familyHistoryTextSize";
-  var TOTAL = 4;
+  var TOTAL = 5;
   var current = 1;
   var savedScroll = 0;
 
@@ -17,6 +17,7 @@
   var printBtn = document.getElementById("print-guide");
   var startOverBtn = document.getElementById("start-over");
   var otherCards = document.getElementById("other-cards");
+  var johnFurther = document.getElementById("john-further");
   var lightbox = document.getElementById("lightbox");
   var lightboxImg = document.getElementById("lightbox-img");
   var lightboxCaption = document.getElementById("lightbox-caption");
@@ -132,6 +133,9 @@
     if (otherCards) {
       otherCards.open = false;
     }
+    if (johnFurther) {
+      johnFurther.open = false;
+    }
     showStep(1, true);
   });
 
@@ -183,6 +187,9 @@
     dnaDetails.hidden = false;
     if (otherCards) {
       otherCards.open = true;
+    }
+    if (johnFurther) {
+      johnFurther.open = true;
     }
   });
 
