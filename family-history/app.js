@@ -1,6 +1,6 @@
 (function () {
   var STORAGE_KEY = "familyHistoryTextSize";
-  var TOTAL = 5;
+  var TOTAL = 4;
   var current = 1;
   var savedScroll = 0;
 
