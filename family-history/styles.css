@@ -165,7 +165,7 @@ figcaption,
   margin: 0;
   padding: 0;
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(5, minmax(0, 1fr));
   gap: 0.4rem;
 }
 
@@ -193,9 +193,10 @@ figcaption,
 
 .tab-label {
   display: none;
-  font-size: 0.78rem;
+  font-size: 0.74rem;
   line-height: 1.2;
   text-align: center;
+  padding: 0 0.15rem;
 }
 
 .step-tab.is-active {
@@ -261,11 +262,77 @@ main {
 .tip-box,
 .callout,
 .scan-card,
-.dna-details {
+.dna-details,
+.line-card {
   background: var(--cream);
   border: 1px solid var(--border);
   border-radius: 12px;
   padding: 0.9rem;
+}
+
+.lines-grid {
+  display: grid;
+  gap: 1rem;
+  margin: 1rem 0;
+}
+
+@media (min-width: 800px) {
+  .lines-grid {
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+  }
+}
+
+.line-card h3 {
+  color: var(--forest);
+  margin-bottom: 0.35rem;
+}
+
+.line-subhead {
+  margin: 0 0 0.25rem;
+  font-weight: 700;
+}
+
+.line-label {
+  display: inline-block;
+  margin: 0 0 0.8rem;
+  color: var(--forest);
+  font-size: 0.92rem;
+  font-weight: 700;
+}
+
+.line-card h4 {
+  margin: 0.85rem 0 0.3rem;
+  font-family: var(--heading);
+  font-size: 1.05rem;
+  color: var(--ink);
+}
+
+.line-list {
+  margin: 0;
+  padding-left: 1.15rem;
+}
+
+.line-list li {
+  margin: 0.4rem 0;
+}
+
+.muted-note,
+.line-footnote {
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.muted-note {
+  margin: 0.85rem 0 0;
+}
+
+.line-footnote {
+  margin: 0.2rem 0 0;
+}
+
+.line-card .fold {
+  margin-top: 1rem;
 }
 
 .info-card h3,
