@@ -286,48 +286,56 @@ main {
 .line-card h3 {
   color: var(--forest);
   margin-bottom: 0.35rem;
-}
-
-.line-subhead {
-  margin: 0 0 0.25rem;
-  font-weight: 700;
+  font-size: 1.12rem;
 }
 
 .line-label {
   display: inline-block;
   margin: 0 0 0.8rem;
   color: var(--forest);
-  font-size: 0.92rem;
+  font-size: 1rem;
   font-weight: 700;
 }
 
 .line-card h4 {
-  margin: 0.85rem 0 0.3rem;
+  margin: 0.95rem 0 0.3rem;
   font-family: var(--heading);
   font-size: 1.05rem;
   color: var(--ink);
 }
 
-.line-list {
+.line-list,
+.line-notes {
   margin: 0;
   padding-left: 1.15rem;
 }
 
-.line-list li {
+.line-list li,
+.line-notes li {
   margin: 0.4rem 0;
 }
 
-.muted-note,
+.line-notes {
+  margin: 0.35rem 0 0.15rem;
+  padding: 0.45rem 0.7rem 0.45rem 1.35rem;
+  background: var(--card);
+  border-left: 3px solid var(--gold);
+  border-radius: 0 8px 8px 0;
+}
+
+.line-notes li {
+  color: var(--ink);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.further-list li {
+  margin: 0.65rem 0;
+}
+
 .line-footnote {
   color: var(--muted);
-  font-size: 0.92rem;
-}
-
-.muted-note {
-  margin: 0.85rem 0 0;
-}
-
-.line-footnote {
+  font-size: 1rem;
   margin: 0.2rem 0 0;
 }
 
